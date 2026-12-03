@@ -1,0 +1,148 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 3rem 1.25rem;
+  background:
+    radial-gradient(ellipse at 50% 0, rgba(174, 116, 35, 0.2), transparent 34rem),
+    #100d18;
+  color: #f7f0df;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+}
+
+.page-shell {
+  width: min(100%, 48rem);
+  margin: 0 auto;
+}
+
+.page-heading {
+  margin: 0 auto 2rem;
+  text-align: center;
+}
+
+.eyebrow {
+  color: #e7bd72;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+}
+
+h1,
+h2 {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+h1 {
+  margin: 0.75rem 0;
+  font-size: clamp(2.2rem, 8vw, 4rem);
+  line-height: 1.08;
+}
+
+.page-heading > p:last-child {
+  color: #d3c9b6;
+  line-height: 1.6;
+}
+
+.request-card {
+  padding: clamp(1.25rem, 5vw, 2.5rem);
+  border: 1px solid rgba(231, 189, 114, 0.35);
+  border-radius: 1.25rem;
+  background: rgba(29, 24, 37, 0.92);
+  box-shadow: 0 1.5rem 4rem rgba(0, 0, 0, 0.35);
+}
+
+.request-card h2 {
+  margin-top: 0;
+  color: #f5dfb3;
+}
+
+.request-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.request-form label {
+  font-weight: 700;
+}
+
+.request-form textarea {
+  width: 100%;
+  min-height: 12rem;
+  padding: 1rem;
+  border: 1px solid rgba(231, 189, 114, 0.5);
+  border-radius: 0.75rem;
+  background: #17131e;
+  color: #fff;
+  font: inherit;
+  line-height: 1.55;
+  resize: vertical;
+}
+
+.request-form textarea::placeholder {
+  color: #aaa1b0;
+}
+
+.request-form textarea:focus-visible {
+  outline: 2px solid #f1ca7c;
+  outline-offset: 2px;
+}
+
+.estimate {
+  padding: 1rem;
+  border: 1px solid rgba(231, 189, 114, 0.4);
+  border-radius: 0.75rem;
+  background: rgba(231, 189, 114, 0.08);
+}
+
+.estimate p {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0.25rem 0;
+}
+
+.estimate strong {
+  color: #f5dfb3;
+  text-align: right;
+}
+
+.estimate-note,
+.delivery-note {
+  color: #c6bdad;
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.request-form button {
+  min-height: 3.25rem;
+  justify-self: start;
+  padding: 0.75rem 1.5rem;
+  border: 0;
+  border-radius: 0.65rem;
+  background: #e7bd72;
+  color: #211a10;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 800;
+}
+
+.request-form button:hover {
+  background: #f1d49e;
+}
+
+.request-form button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+.request-status {
+  color: #f5dfb3;
+  font-weight: 700;
+}
+
+.delivery-note {
+  margin-bottom: 0;
+}

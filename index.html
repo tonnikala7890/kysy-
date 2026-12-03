@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#100d18">
+    <title>Verkkosivun tilaus</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="page-heading">
+        <p class="eyebrow">VERKKOSIVUN TILAUS</p>
+        <h1>Millaisen verkkosivun haluaisit?</h1>
+        <p>Kuvaile ideaasi, niin saat ennen lähetystä alustavan koko- ja hinta-arvion.</p>
+      </header>
+
+      <section class="request-card" aria-labelledby="request-title">
+        <h2 id="request-title">Kerro ideastasi</h2>
+        <form class="request-form" action="https://formsubmit.co/misha.everman@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="Uusi verkkosivupyyntö">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="Sivuston kokoarvio" data-request-size-field>
+          <input type="hidden" name="Hinta-arvio" data-request-price-field>
+          <label for="website-request">Millaisen sivuston haluat?</label>
+          <textarea
+            id="website-request"
+            name="Verkkosivupyyntö"
+            rows="8"
+            placeholder="Kuvaile esimerkiksi, millainen peli tai muu sivusto olisi mielessäsi."
+            required
+          ></textarea>
+
+          <div class="estimate" aria-live="polite">
+            <p>Sivuston kokoarvio <strong data-request-size>Kirjoita ensin kuvaus</strong></p>
+            <p>Hinta-arvio <strong data-request-price>—</strong></p>
+          </div>
+          <p class="estimate-note">Vertailusivun HTML-tiedosto on 187 883 tavua eli noin 188 KB. Pelillisen tai interaktiivisen sivuston arvio käyttää tätä kokoa; yksinkertaisen sivuston arvio on noin puolet siitä. Mainitut erikoistoiminnot voivat kasvattaa arviota. Hinta on 1 sentti per KB. Arvio ei perustu tekstin pituuteen eikä sivu- tai kuvamääriin. Lomake ei veloita maksua.</p>
+          <button type="submit">Lähetä pyyntö</button>
+        </form>
+        <p class="request-status" data-request-status role="status" aria-live="polite"></p>
+        <p class="delivery-note">Pyyntö lähetetään sähköpostitse osoitteeseen misha.everman@gmail.com. Ensimmäisellä kerralla osoite pitää vahvistaa FormSubmit-palvelun sähköpostista. Lähettäminen vaatii, että sivusto on julkaistu verkkopalvelimelle.</p>
+      </section>
+    </main>
+  </body>
+</html>
